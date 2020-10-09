@@ -1,1 +1,1 @@
-Welcome to the it wiki!
+You will know how to use the package quite easily, follow the next to learn about the benefits and contents of the package
