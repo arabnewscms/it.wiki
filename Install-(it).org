@@ -23,4 +23,4 @@ and you want to make your admin account by migrate
 now you can visit your admin panel on http://localhost/projectname/public/admin
 or run your serve 
 http://127.0.0.1:8000/admin
-
+ 
